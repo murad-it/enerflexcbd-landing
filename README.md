@@ -1,36 +1,36 @@
 # EnerflexCBD Landing
 
-Production-ready single-page landing for EnerflexCBD with local lead API integration.
+Готовый к продакшену одностраничный лендинг EnerflexCBD с локальной интеграцией API для заявок.
 
-## What was done
+## Что сделано
 
-- Replaced product naming/content to **EnerflexCBD** across the page.
-- Updated all order forms to submit to local `api.php`.
-- Fixed form field consistency (`name`, `phone`) in all visible order forms.
-- Replaced product image with the provided asset (`landing/product.png`).
-- Removed external and noisy injected artifacts from the HTML export.
-- Cleaned navigation links to internal page anchors.
-- Hardened `api.php` response handling and validation for stable frontend behavior.
+- Обновлено название и контент товара на **EnerflexCBD** по всему лендингу.
+- Все формы заказа переведены на локальную отправку в `api.php`.
+- Исправлена согласованность полей формы (`name`, `phone`) во всех видимых формах.
+- Заменено изображение товара на предоставленный файл (`landing/product.png`).
+- Удалены внешние и шумные инжектированные артефакты из HTML-экспорта.
+- Навигационные ссылки приведены к внутренним якорям страницы.
+- Усилена обработка ответов и валидация в `api.php` для стабильной работы фронтенда.
 
-## Project structure
+## Структура проекта
 
-- `landing/index.html` — main landing page
-- `landing/api.php` — local lead submission endpoint
-- `landing/input.js` — client-side form behavior
-- `landing/*` — static assets (images, styles, scripts)
+- `landing/index.html` — основной файл лендинга
+- `landing/api.php` — локальный endpoint для отправки заявок
+- `landing/input.js` — клиентская логика формы
+- `landing/*` — статические ассеты (изображения, стили, скрипты)
 
-## Run locally
+## Локальный запуск
 
 ```bash
 cd landing
 php -S 127.0.0.1:8080
 ```
 
-Then open:
+После запуска открыть:
 
 - `http://127.0.0.1:8080/index.html`
 
-## Notes
+## Примечания
 
-- `lead.txt` is generated at runtime and excluded from git.
-- API token and offer settings are configured in `landing/api.php`.
+- `lead.txt` создаётся во время работы и исключён из git.
+- Токен API и настройки оффера заданы в `landing/api.php`.
